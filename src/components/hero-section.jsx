@@ -1,7 +1,6 @@
 import { motion } from "framer-motion";
 import { Button } from "./button";
 import { Navbar } from "./navbar";
-import { artworks } from "../data/artworks";
 
 export function HeroSection() {
   return (
@@ -44,12 +43,6 @@ export function HeroSection() {
             <Button asChild variant="outline">
               <a href="#contact">Get in touch</a>
             </Button>
-          </div>
-
-          <div className="hero-stats">
-            <span>{artworks.filter((a) => !a.sold).length} works available</span>
-            <span className="hero-stats-dot">·</span>
-            <span>Est. 2021</span>
           </div>
         </motion.div>
 
