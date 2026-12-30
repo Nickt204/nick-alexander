@@ -123,7 +123,7 @@ a {
 }
 
 .hero-copy {
-  max-width: 680px;
+  min-width: 0;
 }
 
 .hero-commission-tag {
@@ -139,7 +139,7 @@ a {
 /* Logo + headline panel (solid black block) */
 .hero-title-wrap {
   position: relative;
-  margin: 0 0 28px;
+  margin: 0 0 12px;
   padding: 24px 24px 32px;
   background: #000;
 }
@@ -160,7 +160,7 @@ a {
   position: relative;
   margin: 0;
   font-family: var(--display);
-  font-size: clamp(2.2rem, 4.4vw, 4rem);
+  font-size: clamp(2.2rem, 4.2vw, 4rem);
   line-height: 1.02;
   font-weight: 800;
   letter-spacing: -0.045em;
@@ -178,7 +178,7 @@ a {
   margin: 0 0 28px;
   padding: 0 24px;
   font-family: var(--display);
-  font-size: clamp(1rem, 1.5vw, 1.35rem);
+  font-size: clamp(1rem, 1.3vw, 1.15rem);
   line-height: 1.4;
   font-weight: 700;
   letter-spacing: -0.03em;
@@ -195,28 +195,13 @@ a {
   align-items: flex-start;
   gap: 12px;
   padding: 0 24px;
+  margin-top: 48px;
 }
 
 .button-row--stacked .btn {
   width: 100%;
   max-width: 320px;
   justify-content: center;
-}
-
-/* Stats row */
-.hero-stats {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-top: 28px;
-  padding: 0 24px;
-  font-size: 0.8rem;
-  color: #555;
-  letter-spacing: 0.04em;
-}
-
-.hero-stats-dot {
-  color: #333;
 }
 
 .btn {
@@ -612,19 +597,6 @@ a {
 }
 
 .footer-nav a:hover {
-  color: #f3f3f3;
-}
-
-.footer-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
-  justify-content: center;
-  font-size: 0.9rem;
-  color: #a2a2a2;
-}
-
-.footer-links a:hover {
   color: #f3f3f3;
 }
 
