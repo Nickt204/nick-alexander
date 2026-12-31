@@ -1,5 +1,9 @@
 # Agent Rules
 
+## Pick up where we left off
+
+At the start of each task, read `STATUS.md` in the project root to see where work stopped and what the next action is. At the end of each task, overwrite `STATUS.md` with the current state: where we got to, the next action, open questions, and parked ideas. Keep it under about 10 lines.
+
 ## Start with the wiki
 
 At the start of each task, check `_context/wiki/index.md` to decide
