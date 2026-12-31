@@ -162,7 +162,21 @@ The site uses a dark theme throughout (`#070707` background). Key CSS variables 
 
 Desktop spacing (48px side gaps) is too wide on a phone, so `src/App.css` has one block near the end — `@media (max-width: 767px)`, under the comment "Phone-width spacing" — that cuts the gaps to about 20px, resizes the hero headline, and lets the footer links wrap. The About section has its own small phone block next to its styles. When adding a new section with side padding or margin, add it to that phone block too.
 
-To check on a phone size without a phone: run `npm run build`, then `npm run preview`, and open the page in Chrome with Developer Tools device mode set to about 390px wide. The page should never scroll sideways. A quick check on a real phone is still worthwhile.
+To check on a phone size without a phone: run `npm run dev` (or `npm run build`, then `npm run preview` for a final check of what will go live), and open the page in Chrome with Developer Tools device mode set to about 390px wide. The page should never scroll sideways. A quick check on a real phone is still worthwhile.
+
+## Previewing changes (cheat sheet)
+
+Run these from the project folder, in the IDE terminal.
+
+| What you want | What to do |
+|---|---|
+| See changes as you edit | `npm run dev`, then open http://localhost:5173. It updates on save. |
+| Stop the dev server | Click in the terminal and press **Ctrl+C**. |
+| Check what will go live (the production build) | `npm run build && npm run preview`, then open the address it prints. |
+| Check phone layout | Works on the dev server or the production preview. Open it in Chrome, press Cmd+Option+I, then Cmd+Shift+M, and set the width to about 390px. |
+| Run two things at once | Open a second terminal tab with the **+** icon in the terminal panel. |
+
+Nothing goes live until it is committed and pushed to `main` (see [deployment.md](./deployment.md)).
 
 ## Areas likely to grow
 

@@ -1,3 +1,20 @@
+# Nick Alexander — website
+
+## Quick start
+
+Run these from the project folder.
+
+| What you want | Command |
+|---|---|
+| See changes as you edit | `npm run dev`, then open http://localhost:5173 |
+| Stop it | Ctrl+C in the terminal |
+| Check what will go live (the production build) | `npm run build && npm run preview` |
+| Check phone layout | Works on the dev server or the production preview. Open it in Chrome, press Cmd+Option+I then Cmd+Shift+M, set width to about 390px |
+
+Nothing goes live until it is committed and pushed to `main`. More detail is in `_context/wiki/`.
+
+---
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
